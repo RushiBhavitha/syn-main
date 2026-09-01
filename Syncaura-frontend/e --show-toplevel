@@ -1,0 +1,229 @@
+ .github/workflows/backend-ci.yml                   |   46 [32m+[m
+ SYNCAURA-AI-PART-/.github/CODEOWNERS               |    1 [32m+[m
+ SYNCAURA-AI-PART-/.gitignore                       |    7 [32m+[m
+ SYNCAURA-AI-PART-/api/app.py                       |    0
+ SYNCAURA-AI-PART-/api/dependencies.py              |    0
+ SYNCAURA-AI-PART-/api/routes/attendance.py         |    0
+ SYNCAURA-AI-PART-/api/routes/caption.py            |    0
+ SYNCAURA-AI-PART-/api/routes/chatbot.py            |    0
+ SYNCAURA-AI-PART-/api/routes/complaints.py         |    0
+ SYNCAURA-AI-PART-/api/routes/leave.py              |    0
+ SYNCAURA-AI-PART-/api/routes/notes.py              |    0
+ SYNCAURA-AI-PART-/api/routes/spam.py               |    0
+ SYNCAURA-AI-PART-/docker/Dockerfile                |    0
+ SYNCAURA-AI-PART-/docker/docker-compose.yml        |    0
+ SYNCAURA-AI-PART-/docs/.gitkeep                    |    1 [32m+[m
+ SYNCAURA-AI-PART-/docs/api_endpoints.md            |    0
+ SYNCAURA-AI-PART-/docs/architecture.md             |    0
+ SYNCAURA-AI-PART-/docs/evaluation.md               |    0
+ SYNCAURA-AI-PART-/docs/feature_mapping.md          |    0
+ SYNCAURA-AI-PART-/docs/overview.md                 |    0
+ SYNCAURA-AI-PART-/requirements.txt                 |    0
+ SYNCAURA-AI-PART-/scripts/download_models.sh       |    0
+ SYNCAURA-AI-PART-/scripts/run_server.sh            |    0
+ SYNCAURA-AI-PART-/scripts/setup_env.sh             |    0
+ .../src/attendance/attendance_logic.py             |    0
+ .../src/attendance/face_recognition.py             |    0
+ SYNCAURA-AI-PART-/src/attendance/geo_check.py      |    0
+ .../src/caption_generator/caption_utils.py         |    0
+ .../src/caption_generator/inference.py             |    0
+ SYNCAURA-AI-PART-/src/caption_generator/model.py   |    0
+ SYNCAURA-AI-PART-/src/chatbot/inference.py         |    0
+ SYNCAURA-AI-PART-/src/chatbot/prompts.py           |    0
+ SYNCAURA-AI-PART-/src/chatbot/train.py             |    0
+ SYNCAURA-AI-PART-/src/chatbot/utils.py             |    0
+ SYNCAURA-AI-PART-/src/common/config.py             |    0
+ SYNCAURA-AI-PART-/src/common/constants.py          |    0
+ SYNCAURA-AI-PART-/src/common/logger.py             |    0
+ SYNCAURA-AI-PART-/src/common/utils.py              |    0
+ .../src/complaint_validator/categorizer.py         |    0
+ .../complaint_validator/resolution_suggester.py    |    0
+ .../src/complaint_validator/validator.py           |    0
+ .../src/leave_management/auto_approval.py          |    0
+ .../src/leave_management/leave_classifier.py       |    0
+ SYNCAURA-AI-PART-/src/leave_management/notifier.py |    0
+ SYNCAURA-AI-PART-/src/note_taking/README.md        |   36 [32m+[m
+ SYNCAURA-AI-PART-/src/note_taking/app.py           |  148 [32m+[m
+ .../src/note_taking/augment_dataset_safe.py        |  206 [32m+[m
+ SYNCAURA-AI-PART-/src/note_taking/combined.py      |  170 [32m+[m
+ SYNCAURA-AI-PART-/src/note_taking/meeting_notes.py |    0
+ SYNCAURA-AI-PART-/src/note_taking/predict.py       |  151 [32m+[m
+ SYNCAURA-AI-PART-/src/note_taking/prepare_data.py  |   28 [32m+[m
+ .../src/note_taking/sample_dataset.csv             |   20 [32m+[m
+ .../src/note_taking/speech_to_text.py              |    0
+ SYNCAURA-AI-PART-/src/note_taking/summarizer.py    |    0
+ .../src/note_taking/test_sentences.txt             |   14 [32m+[m
+ SYNCAURA-AI-PART-/src/note_taking/train_model.py   |   94 [32m+[m
+ SYNCAURA-AI-PART-/src/spam_checker/classifier.py   |    0
+ SYNCAURA-AI-PART-/src/spam_checker/email_parser.py |    0
+ SYNCAURA-AI-PART-/tests/test_attendance.py         |    0
+ SYNCAURA-AI-PART-/tests/test_caption.py            |    0
+ SYNCAURA-AI-PART-/tests/test_chatbot.py            |    0
+ SYNCAURA-AI-PART-/tests/test_complaints.py         |    0
+ SYNCAURA-AI-PART-/tests/test_leave.py              |    0
+ SYNCAURA-AI-PART-/tests/test_notes.py              |    0
+ SYNCAURA-AI-PART-/tests/test_spam.py               |    0
+ Syncaura-backend/.env.example                      |   52 [32m+[m
+ Syncaura-backend/.gitignore                        |  136 [32m+[m
+ Syncaura-backend/Dockerfile                        |   13 [32m+[m
+ Syncaura-backend/README.md                         |  532 [32m++[m
+ Syncaura-backend/database.json                     |    9 [32m+[m
+ Syncaura-backend/env.example                       |   46 [32m+[m
+ Syncaura-backend/index.js                          |  114 [32m+[m
+ Syncaura-backend/outlook-sync/auth.js              |   39 [32m+[m
+ Syncaura-backend/outlook-sync/outlook.js           |   38 [32m+[m
+ Syncaura-backend/outlook-sync/package.json         |   19 [32m+[m
+ Syncaura-backend/outlook-sync/server.js            |  115 [32m+[m
+ Syncaura-backend/package-lock.json                 | 4431 [32m+++++++++++++++[m
+ Syncaura-backend/package.json                      |   38 [32m+[m
+ Syncaura-backend/public/.gitkeep                   |    0
+ Syncaura-backend/request.http                      |   28 [32m+[m
+ Syncaura-backend/server.js                         |   21 [32m+[m
+ Syncaura-backend/src/.DS_Store                     |  Bin [31m0[m -> [32m10244[m bytes
+ Syncaura-backend/src/app.js                        |   95 [32m+[m
+ Syncaura-backend/src/config/db.js                  |   53 [32m+[m
+ Syncaura-backend/src/config/init.sql               |  269 [32m+[m
+ Syncaura-backend/src/config/mongodb.js             |   31 [32m+[m
+ Syncaura-backend/src/config/roles.js               |    8 [32m+[m
+ Syncaura-backend/src/config/socket.js              |   73 [32m+[m
+ .../src/controllers/attachmentController.js        |   45 [32m+[m
+ Syncaura-backend/src/controllers/authController.js |  282 [32m+[m
+ .../src/controllers/channelController.js           |  180 [32m+[m
+ .../src/controllers/chatbotController.js           |  246 [32m+[m
+ .../src/controllers/complaintController.js         |  439 [32m++[m
+ .../src/controllers/dashboardController.js         |  215 [32m+[m
+ .../src/controllers/documentController.js          |  173 [32m+[m
+ .../src/controllers/githubController.js            |   99 [32m+[m
+ .../src/controllers/leaveController.js             |  112 [32m+[m
+ .../src/controllers/meetingController.js           |  211 [32m+[m
+ .../src/controllers/messageController.js           |   94 [32m+[m
+ Syncaura-backend/src/controllers/noteController.js |   44 [32m+[m
+ .../src/controllers/notice.controller.js           |  240 [32m+[m
+ .../src/controllers/notificationController.js      |  142 [32m+[m
+ .../src/controllers/projectController.js           |  173 [32m+[m
+ .../src/controllers/reportController.js            |  107 [32m+[m
+ .../src/controllers/task.controller.js             |  464 [32m++[m
+ Syncaura-backend/src/features/auth/authSlice.js    |   40 [32m+[m
+ Syncaura-backend/src/middlewares/auth.js           |   55 [32m+[m
+ Syncaura-backend/src/middlewares/errorHandler.js   |   26 [32m+[m
+ Syncaura-backend/src/middlewares/role.js           |   13 [32m+[m
+ Syncaura-backend/src/middlewares/upload.js         |   50 [32m+[m
+ Syncaura-backend/src/models/Attachment.js          |   14 [32m+[m
+ Syncaura-backend/src/models/Channel.js             |   38 [32m+[m
+ Syncaura-backend/src/models/Complaint.js           |   89 [32m+[m
+ Syncaura-backend/src/models/Document.js            |   34 [32m+[m
+ Syncaura-backend/src/models/Leave.js               |   45 [32m+[m
+ Syncaura-backend/src/models/Meetings.js            |   60 [32m+[m
+ Syncaura-backend/src/models/Message.js             |   35 [32m+[m
+ Syncaura-backend/src/models/Note.js                |   21 [32m+[m
+ Syncaura-backend/src/models/Notification.js        |   59 [32m+[m
+ Syncaura-backend/src/models/Project.js             |   28 [32m+[m
+ Syncaura-backend/src/models/User.js                |   51 [32m+[m
+ Syncaura-backend/src/models/notice.model.js        |   32 [32m+[m
+ Syncaura-backend/src/models/task.model.js          |   60 [32m+[m
+ Syncaura-backend/src/models/upload.js              |   11 [32m+[m
+ Syncaura-backend/src/routes/attachment.routes.js   |   11 [32m+[m
+ Syncaura-backend/src/routes/authRoutes.js          |   35 [32m+[m
+ Syncaura-backend/src/routes/calendarTest.route.js  |   26 [32m+[m
+ Syncaura-backend/src/routes/channelRoutes.js       |   28 [32m+[m
+ Syncaura-backend/src/routes/chatbotRoutes.js       |   10 [32m+[m
+ Syncaura-backend/src/routes/complaintRoutes.js     |   61 [32m+[m
+ Syncaura-backend/src/routes/dashboardRoutes.js     |   57 [32m+[m
+ Syncaura-backend/src/routes/documentRoutes.js      |   29 [32m+[m
+ Syncaura-backend/src/routes/github.routes.js       |   23 [32m+[m
+ Syncaura-backend/src/routes/googleAuth.route.js    |  158 [32m+[m
+ Syncaura-backend/src/routes/googleAuthRoutes.js    |   31 [32m+[m
+ Syncaura-backend/src/routes/leaveRoutes.js         |   21 [32m+[m
+ Syncaura-backend/src/routes/meeting.routes.js      |   15 [32m+[m
+ Syncaura-backend/src/routes/messageRoutes.js       |   22 [32m+[m
+ Syncaura-backend/src/routes/note.routes.js         |   14 [32m+[m
+ Syncaura-backend/src/routes/notice.routes.js       |   57 [32m+[m
+ Syncaura-backend/src/routes/notificationRoutes.js  |   35 [32m+[m
+ Syncaura-backend/src/routes/projectRoutes.js       |   24 [32m+[m
+ Syncaura-backend/src/routes/reportRoutes.js        |   10 [32m+[m
+ Syncaura-backend/src/routes/task.routes.js         |   38 [32m+[m
+ Syncaura-backend/src/scheduler/emailReminder.js    |   72 [32m+[m
+ Syncaura-backend/src/scheduler/meetingReminder.js  |   83 [32m+[m
+ .../src/scheduler/reminderScheduler.js             |   30 [32m+[m
+ Syncaura-backend/src/scheduler/taskReminder.js     |  168 [32m+[m
+ Syncaura-backend/src/services/emailService.js      |   23 [32m+[m
+ Syncaura-backend/src/services/githubAPI.js         |  123 [32m+[m
+ Syncaura-backend/src/services/googleCalendar.js    |   77 [32m+[m
+ Syncaura-backend/src/services/slackBot.js          |  244 [32m+[m
+ Syncaura-backend/src/testEmail.js                  |    9 [32m+[m
+ Syncaura-backend/src/testReminder.js               |   10 [32m+[m
+ Syncaura-backend/src/utils/email.js                |   72 [32m+[m
+ Syncaura-backend/src/utils/exportUtils.js          |   46 [32m+[m
+ Syncaura-backend/src/utils/generateGoogleToken.js  |   45 [32m+[m
+ Syncaura-backend/src/utils/generateTokens.js       |   26 [32m+[m
+ Syncaura-backend/src/utils/googleAuth.js           |   28 [32m+[m
+ Syncaura-backend/src/utils/notificationService.js  |   47 [32m+[m
+ Syncaura-backend/src/utils/notifications.js        |  251 [32m+[m
+ Syncaura-backend/src/utils/otp.js                  |    3 [32m+[m
+ Syncaura-backend/src/utils/taskActivityLogger.js   |   20 [32m+[m
+ Syncaura-backend/src/validators/authValidators.js  |   36 [32m+[m
+ Syncaura-frontend/.env.example                     |   17 [32m+[m
+ Syncaura-frontend/.gitignore                       |   27 [32m+[m
+ Syncaura-frontend/README.md                        |  286 [32m+[m
+ Syncaura-frontend/docs/DOCUMENTATION.md            |  409 [32m++[m
+ Syncaura-frontend/docs/Work.md                     |   47 [32m+[m
+ Syncaura-frontend/docs/api-testing-report.md       |  154 [32m+[m
+ Syncaura-frontend/docs/api_test_documentation.md   |  154 [32m+[m
+ Syncaura-frontend/docs/route-testing-report.md     |   81 [32m+[m
+ Syncaura-frontend/eslint.config.js                 |   29 [32m+[m
+ Syncaura-frontend/index.html                       |   13 [32m+[m
+ Syncaura-frontend/package-lock.json                | 5798 [32m++++++++++++++++++++[m
+ Syncaura-frontend/package.json                     |   47 [32m+[m
+ Syncaura-frontend/public/background/dark.png       |  Bin [31m0[m -> [32m1623551[m bytes
+ Syncaura-frontend/public/background/light.png      |  Bin [31m0[m -> [32m1191646[m bytes
+ .../public/background/signin-light.png             |  Bin [31m0[m -> [32m1191646[m bytes
+ Syncaura-frontend/public/fonts/Anta-Regular.ttf    |  Bin [31m0[m -> [32m73740[m bytes
+ Syncaura-frontend/public/fonts/Poppins-Light.ttf   |  Bin [31m0[m -> [32m159892[m bytes
+ Syncaura-frontend/public/fonts/Poppins-Regular.ttf |  Bin [31m0[m -> [32m158240[m bytes
+ Syncaura-frontend/public/images/Auth/facebook.png  |  Bin [31m0[m -> [32m981[m bytes
+ Syncaura-frontend/public/images/Auth/github.png    |  Bin [31m0[m -> [32m875[m bytes
+ Syncaura-frontend/public/images/Auth/google.png    |  Bin [31m0[m -> [32m1206[m bytes
+ .../public/images/Auth/loginHuman.png              |  Bin [31m0[m -> [32m166508[m bytes
+ Syncaura-frontend/public/images/Auth/signup.png    |  Bin [31m0[m -> [32m129939[m bytes
+ Syncaura-frontend/public/images/LastProjects/M.png |  Bin [31m0[m -> [32m1657[m bytes
+ Syncaura-frontend/public/images/LastProjects/V.png |  Bin [31m0[m -> [32m1687[m bytes
+ .../public/images/LastProjects/facebook.png        |  Bin [31m0[m -> [32m15425[m bytes
+ .../public/images/LastProjects/messanger.png       |  Bin [31m0[m -> [32m1766[m bytes
+ .../public/images/LastProjects/remainingtime.png   |  Bin [31m0[m -> [32m1616[m bytes
+ .../public/images/LastProjects/time.png            |  Bin [31m0[m -> [32m1982[m bytes
+ .../public/images/LastProjects/twitter.png         |  Bin [31m0[m -> [32m1315[m bytes
+ .../public/images/LastProjects/wallet.png          |  Bin [31m0[m -> [32m863[m bytes
+ .../public/images/LatestEvent/bag.png              |  Bin [31m0[m -> [32m617[m bytes
+ .../public/images/LatestEvent/stage.png            |  Bin [31m0[m -> [32m432[m bytes
+ Syncaura-frontend/public/images/Meeting/clock.png  |  Bin [31m0[m -> [32m1060[m bytes
+ .../public/images/Meeting/dark/clock.png           |  Bin [31m0[m -> [32m915[m bytes
+ .../public/images/Meeting/dark/document.png        |  Bin [31m0[m -> [32m1179[m bytes
+ .../public/images/Meeting/dark/user.png            |  Bin [31m0[m -> [32m36257[m bytes
+ .../public/images/Meeting/document.png             |  Bin [31m0[m -> [32m563[m bytes
+ Syncaura-frontend/public/images/Meeting/user.png   |  Bin [31m0[m -> [32m1370[m bytes
+ Syncaura-frontend/public/images/chatbot.png        |  Bin [31m0[m -> [32m2106[m bytes
+ Syncaura-frontend/public/images/clipboard.png      |  Bin [31m0[m -> [32m800[m bytes
+ Syncaura-frontend/public/images/file.png           |  Bin [31m0[m -> [32m606[m bytes
+ Syncaura-frontend/public/images/headerchatbot.png  |  Bin [31m0[m -> [32m1705[m bytes
+ Syncaura-frontend/public/images/hero_3d.png        |  Bin [31m0[m -> [32m991882[m bytes
+ Syncaura-frontend/public/images/hero_3d_new.png    |  Bin [31m0[m -> [32m852574[m bytes
+ Syncaura-frontend/public/images/member.png         |  Bin [31m0[m -> [32m1032[m bytes
+ Syncaura-frontend/public/images/messages.png       |  Bin [31m0[m -> [32m606[m bytes
+ Syncaura-frontend/public/images/office_lobby.png   |  Bin [31m0[m -> [32m808027[m bytes
+ Syncaura-frontend/public/images/qr.png             |  Bin [31m0[m -> [32m93707[m bytes
+ Syncaura-frontend/public/images/stages.png         |  Bin [31m0[m -> [32m426[m bytes
+ Syncaura-frontend/public/images/task.png           |  Bin [31m0[m -> [32m1617[m bytes
+ .../public/images/task/taskcompleted.png           |  Bin [31m0[m -> [32m772[m bytes
+ Syncaura-frontend/public/images/task/taskdelay.png |  Bin [31m0[m -> [32m740[m bytes
+ Syncaura-frontend/public/vite.svg                  |    1 [32m+[m
+ Syncaura-frontend/src/App.jsx                      |  246 [32m+[m
+ .../src/RouteProtection/ProtectRoute.jsx           |   44 [32m+[m
+ Syncaura-frontend/src/assets/10-Photoroom.png      |  Bin [31m0[m -> [32m1193683[m bytes
+ Syncaura-frontend/src/assets/12-Photoroom.png      |  Bin [31m0[m -> [32m1133415[m bytes
+ Syncaura-frontend/src/assets/13-Photoroom.png      |  Bin [31m0[m -> [32m968657[m bytes
+ Syncaura-frontend/src/assets/14-Photoroom.png      |  Bin [31m0[m -> [32m1069833[m bytes
+ Syncaura-frontend/src/assets/15-Photoroom.png      |  Bin [31m0[m -> [32m1519280[m bytes
+ Syncaura-frontend/src/assets/16-Photoroom.png      |  Bin [31m0[m -> [32m1248009[m bytes
+ Syncaura-frontend/src/assets/17-Photoroom.png      |  Bin [31m0[m -> [32m1489905[m bytes
+ Syncaura-frontend/src/assets/3-Photoroom.png       |  Bin [31m0[m -> [32m1541690[m bytes
+ Syncau
